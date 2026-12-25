@@ -15,5 +15,5 @@ Ask me about Quantified Self, lifelogging, personal archiving or putting AI to w
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#35](https://github.com/adamthede/project-instapaper-archive/pull/35) in [adamthede/project-instapaper-archive](https://github.com/adamthede/project-instapaper-archive)
+1. 💪 Opened PR [#15](https://github.com/adamthede/adamthede.com/pull/15) in [adamthede/adamthede.com](https://github.com/adamthede/adamthede.com)
 <!--END_SECTION:activity-->
