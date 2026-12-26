@@ -15,5 +15,5 @@ Ask me about Quantified Self, lifelogging, personal archiving or putting AI to w
 ### Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#37](https://github.com/adamthede/project-instapaper-archive/pull/37#issuecomment-8070300675) in [adamthede/project-instapaper-archive](https://github.com/adamthede/project-instapaper-archive)
+1. 🗣 Commented on [#37](https://github.com/adamthede/project-instapaper-archive/pull/37#issuecomment-8085042587) in [adamthede/project-instapaper-archive](https://github.com/adamthede/project-instapaper-archive)
 <!--END_SECTION:activity-->
